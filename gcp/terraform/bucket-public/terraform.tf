@@ -13,7 +13,7 @@ terraform {
 provider "google" {
   project = var.gcp_project
   default_labels = {
-    "test-repo" = "rattleback",
+    "test-repo" = "rattleback_chris_test2",
     "test-path" = "gcp_terraform_bucket-without-uniform-access"
   }
 }
